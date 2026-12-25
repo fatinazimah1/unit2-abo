@@ -373,7 +373,7 @@ renderStep(8,`<small>03　/　Latihan · Rumusan · 1 minit</small><h2>Tahniah! 
 <section class="${score>=3?'yes':'no'}"><div class="scoreline"><b>ID murid · ${pupilCode}</b><strong>Skor ${score}/4</strong></div>${score>=3?'Sasaran latihan dicapai.':'Semak semula arah pendermaan dalam bahagian Ramalan.'}</section>
 <table class="report"><thead><tr><th>Situasi</th><th>Jawapan anda</th></tr></thead><tbody>${cases.map(([a,b],j)=>`<tr><td>${a} → ${b}</td><td><b style="color:${answers[j].first?'#057344':'#ab2134'}" role="img" aria-label="${answers[j].first?'Betul':'Salah'}">${answers[j].first?'✓':'✕'}</b> ${answers[j].value?'Serasi':'Tidak serasi'}</td></tr>`).join('')}</tbody></table>
 <section class="submit"><b>Hantar keputusan anda</b><ol><li>Muat turun <b>Unit2_${pupilCode}.pdf</b> sebelum menutup halaman ini.</li><li>Buka tugasan <b>Unit 2</b> di Google Classroom. Pilih <b>Add or create → File</b> dan lampirkan PDF.</li><li>Klik <b>Turn in</b> dan sahkan penghantaran. Kemudian teruskan ke <b>Unit 3 – Penggumpalan Darah</b>.</li></ol></section>
-<nav class="actions"><button class="go" onclick="downloadResult()">Muat Turun PDF</button><a href="https://classroom.google.com/w/ODk0NDkzMTAwNTU3/tc/OTA0MjAxMzEzMjY2" target="_blank" rel="noopener">Kembali ke Google Classroom ↗</a></nav>
+<nav class="actions"><button class="go" onclick="downloadResult()">Muat Turun PDF</button><a href="https://classroom.google.com/u/1/w/ODg0MDI3OTAxNzA1/tc/OTA0MjEwMTA5MTk2" target="_blank" rel="noopener">Kembali ke Google Classroom ↗</a></nav>
 <p class="note" role="status" id="pdfStatus">Keputusan tidak dihantar secara automatik.</p>`)
 }
 function resultPDF(){
